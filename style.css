@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* 必加！防止邊框撐開寬度 */
+    font-family: "Microsoft JhengHei", 微軟正黑體, sans-serif;
+    font-size: 20px;
+    /* border: solid 1px rgb(247, 5, 5); */ /* 僅供除錯參考 */
+}
+
+body {
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center; /* 水平置中 */
+    align-items: center;     /* 垂直置中 */
+    height: 100vh;           /* 讓 body 填滿螢幕高度 */
+}
+
+.box {
+    width: 400px;
+    background-color: thistle;
+    border: solid 1px rgb(247, 5, 5); /* 只把紅框畫在盒子外圍 */
+}
+
+.top {
+    height: 330px;
+    /* 如果 top 裡面的內容也要置中，可以在這裡也加 flex */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottom {
+    text-align: center;
+    padding: 10px;
+}

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浮光書店 IlluminationBooks</title>
+    <style>
+        /* --- 1. 初始化 --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Noto Serif TC", "Microsoft JhengHei", serif; /* 換成更有氣質的襯線體 */
+        }
+
+        /* --- 2. 整個網頁背景：淺藍色 --- */
+        body {
+            background-color: aliceblue; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* --- 3. 卡片主體 --- */
+        .box {
+            width: 400px;
+            background-color: thistle; /* 卡片藕粉色 */
+            border: solid 1px rgb(247, 5, 5); /* 你的紅框線 */
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* --- 4. 上方照片區域 --- */
+        .top-image {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .top-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* 讓圖片填滿不變形 */
+            transition: transform 0.5s;
+        }
+
+        .top-image:hover img {
+            transform: scale(1.05); /* 滑鼠移上去稍微放大，增加質感 */
+        }
+
+        /* --- 5. 店名標題區 --- */
+        .title-section {
+            padding: 20px 0 10px 0;
+            text-align: center;
+        }
+
+        .title-section h2 {
+            font-size: 24px;
+            color: #333;
+            letter-spacing: 2px;
+        }
+
+        .title-section p {
+            font-size: 14px;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        /* --- 6. 下方資訊區 --- */
+        .bottom {
+            padding: 20px 30px 30px 30px;
+        }
+
+        .info-list {
+            list-style: none;
+            text-align: center;
+            border-top: 1px solid rgba(247, 5, 5, 0.2); /* 淡淡的分隔線 */
+            padding-top: 20px;
+        }
+
+        .info-list li {
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .info-list strong {
+            display: block;
+            font-size: 14px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 2px;
+        }
+
+        /* --- 7. 按鈕區 --- */
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .btn {
+            text-decoration: none;
+            color: white;
+            background-color: #4a4a4a;
+            padding: 10px 25px;
+            border-radius: 50px; /* 圓角按鈕更有設計感 */
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #000;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <div class="top-image">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1000&auto=format&fit=crop" alt="書店照片">
+        </div>
+
+        <div class="title-section">
+            <h2>浮光書店</h2>
+            <p>Illumination Books</p>
+        </div>
+
+        <div class="bottom">
+            <ul class="info-list">
+                <li>
+                    <strong>Address</strong>
+                    台北市大同區赤峰街47巷16號2樓
+                </li>
+                <li>
+                    <strong>Phone</strong>
+                    02 2550 7288
+                </li>
+                <li>
+                    <strong>Hours</strong>
+                    14:00 – 21:30 (週一至週日)
+                </li>
+            </ul>
+
+            <div class="buttons">
+                <a href="#" class="btn">前往網站</a>
+                <a href="#" class="btn">更多資訊</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
